@@ -21,6 +21,12 @@ Additionally, you can delete any installtion with just a single command
 
 For example, command  `butter magento:delete 240` for deleting 2.4.0 installation
 
+## Supported Environment & Magento versions
+
+1. **PHP:** It can install any Magento version that supports PHP version 7.1.3 or higher
+2. **Server:** Nginx
+3. **Operating Systems:** MacOS & Linux
+
 ## How it differs from n98magerun
 
 You may know that Magento version can be installed using n98magerun as well. So, why we developed **Butter**?
@@ -33,9 +39,3 @@ You may know that Magento version can be installed using n98magerun as well. So,
 as the package is already downloaded & stored
 
 The baseline is n98magerun is built to do lot of things & butter is a specialised tool for doing installations.  
-
-## Supported Environment & Magento versions
-
-1. **PHP:** It can install any Magento version that supports PHP version 7.1.3 or higher
-2. **Server:** Nginx
-3. **Operating Systems:** MacOS & Linux
