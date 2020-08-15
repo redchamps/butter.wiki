@@ -34,3 +34,8 @@ as the package is already downloaded & stored
 
 The baseline is n98magerun is built to do lot of things & butter is a specialised tool for doing installations.  
 
+## Supported Environment & Magento versions
+
+1. **PHP:** It can install any Magento version that supports PHP version 7.1.3 or higher
+2. **Server:** Nginx
+3. **Operating Systems:** MacOS & Linux
